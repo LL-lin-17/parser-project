@@ -1,0 +1,8 @@
+tmpfile
+main
+*.o
+*.a
+*.so
+static_test
+dynamic_test
+core
